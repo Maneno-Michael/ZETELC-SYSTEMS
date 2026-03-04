@@ -1,6 +1,6 @@
-import React, { useEffect, useState, Component } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useAnimation } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import {
   Camera,
@@ -17,7 +17,7 @@ import {
 import { ScrollReveal } from '../components/ScrollReveal';
 import { PageTransition } from '../components/PageTransition';
 // Counter Component
-const AnimatedCounter = ({ end, suffix = '', duration = 2 }) => {
+const AnimatedCounter = ({ end, suffix = '', duration = 2 }: { end: number; suffix?: string; duration?: number }) => {
   const [count, setCount] = useState(0);
   const { ref, inView } = useInView({
     triggerOnce: true,

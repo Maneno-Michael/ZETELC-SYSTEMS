@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 interface PageTransitionProps {
-  children: ReactNode;
+  children: React.ReactNode;
 }
 export function PageTransition({ children }: PageTransitionProps) {
   return (
